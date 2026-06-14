@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhavya Sree Jallolla - Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    @media print {
+      body {
+        background-color: white;
+        color: black;
+        font-size: 11px;
+      }
+      .no-print {
+        display: none;
+      }
+      .print-shadow-none {
+        box-shadow: none !important;
+      }
+      .page-break {
+        page-break-before: always;
+      }
+      @page {
+        margin: 1.2cm 1.5cm;
+      }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen py-10 print:py-0">
+
+  <!-- Control panel for web view -->
+  <div class="max-w-4xl mx-auto mb-6 px-4 no-print flex justify-between items-center">
+    <a href="/" class="text-indigo-600 hover:text-indigo-800 flex items-center gap-2 font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+      Back to Portfolio
+    </a>
+    <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-5 rounded-lg shadow-md transition flex items-center gap-2">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <!-- Resume Page Container -->
+  <div class="max-w-4xl mx-auto bg-white p-10 md:p-16 shadow-xl rounded-xl print:shadow-none print:p-0 print:rounded-none">
+    
+    <!-- Header Section -->
+    <header class="border-b-2 border-indigo-600 pb-6 mb-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">BHAVYA SREE JALLOLLA</h1>
+          <p class="text-indigo-600 font-medium tracking-wide uppercase text-sm mt-1">Full Stack Developer & AI Enthusiast</p>
+        </div>
+        <div class="mt-4 md:mt-0 text-left md:text-right text-xs md:text-sm text-gray-600 space-y-1">
+          <p class="flex items-center md:justify-end gap-2">
+            <svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            4/143, Punganuru, Andhra Pradesh - 517247
+          </p>
+          <p class="flex items-center md:justify-end gap-2">
+            <svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            +91 9347688967 | +91 91608181339
+          </p>
+          <p class="flex items-center md:justify-end gap-2">
+            <svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            bhavyasreejallolla967@gmail.com | 2369A3131@mits.ac.in
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <!-- Left Column (Education, Skills, Langs) -->
+      <div class="md:col-span-1 space-y-6">
+        
+        <!-- Education -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Education</h2>
+          <div class="space-y-4">
+            <div>
+              <h3 class="font-semibold text-gray-800 text-xs md:text-sm">B.Tech (CSE - AI)</h3>
+              <p class="text-xs text-gray-600">Madanapalle Institute of Technology & Science</p>
+              <p class="text-xs text-indigo-600 font-medium">2023 - 2027 | CGPA: 8.7</p>
+            </div>
+            <div>
+              <h3 class="font-semibold text-gray-800 text-xs md:text-sm">Intermediate (MPC)</h3>
+              <p class="text-xs text-gray-600">S.V. Junior College, Punganuru</p>
+              <p class="text-xs text-indigo-600 font-medium">2021 - 2023 | 97.3%</p>
+            </div>
+            <div>
+              <h3 class="font-semibold text-gray-800 text-xs md:text-sm">SSC</h3>
+              <p class="text-xs text-gray-600">Z.P.G. High School, Punganuru</p>
+              <p class="text-xs text-indigo-600 font-medium">2020 - 2021 | 90.8%</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Skills</h2>
+          <div class="space-y-2 text-xs">
+            <div>
+              <span class="font-semibold text-gray-700">Languages:</span>
+              <p class="text-gray-600">Python, Core Java, JavaScript</p>
+            </div>
+            <div>
+              <span class="font-semibold text-gray-700">Frontend:</span>
+              <p class="text-gray-600">HTML5, CSS3, React.js, Tailwind CSS</p>
+            </div>
+            <div>
+              <span class="font-semibold text-gray-700">Backend & DB:</span>
+              <p class="text-gray-600">Node.js, Express.js, MySQL, MongoDB</p>
+            </div>
+            <div>
+              <span class="font-semibold text-gray-700">Machine Learning:</span>
+              <p class="text-gray-600">NumPy, Pandas, Scikit-learn</p>
+            </div>
+            <div>
+              <span class="font-semibold text-gray-700">Framework/Stacks:</span>
+              <p class="text-gray-600">MERN Stack</p>
+            </div>
+            <div>
+              <span class="font-semibold text-gray-700">Tools:</span>
+              <p class="text-gray-600">VS Code, Postman, Google Colab, Git, GitHub</p>
+            </div>
+            <div>
+              <span class="font-semibold text-gray-700">Areas:</span>
+              <p class="text-gray-600">Cloud Computing, AI/ML</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Interpersonal Skills -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Interpersonal</h2>
+          <div class="flex flex-wrap gap-1">
+            <span class="bg-gray-100 text-gray-700 text-[10px] md:text-xs px-2 py-1 rounded font-medium">Team Collaboration</span>
+            <span class="bg-gray-100 text-gray-700 text-[10px] md:text-xs px-2 py-1 rounded font-medium">Adaptability</span>
+            <span class="bg-gray-100 text-gray-700 text-[10px] md:text-xs px-2 py-1 rounded font-medium">Empathy</span>
+            <span class="bg-gray-100 text-gray-700 text-[10px] md:text-xs px-2 py-1 rounded font-medium">Communication</span>
+            <span class="bg-gray-100 text-gray-700 text-[10px] md:text-xs px-2 py-1 rounded font-medium">Problem Solving</span>
+          </div>
+        </section>
+
+        <!-- Languages -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Languages</h2>
+          <p class="text-xs text-gray-600 font-medium">English (Professional) | Telugu (Native)</p>
+        </section>
+
+        <!-- Hobbies -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Hobbies</h2>
+          <p class="text-xs text-gray-600 font-medium">Reading | Exploring coding projects | Speaking & Writing</p>
+        </section>
+
+      </div>
+
+      <!-- Right Column (Experience, Projects, Achievements) -->
+      <div class="md:col-span-2 space-y-6">
+        
+        <!-- Experience -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Work Experience</h2>
+          
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-gray-850 text-sm">AI/ML Intern</h3>
+                <span class="text-xs text-indigo-600 font-medium whitespace-nowrap">May 2026 - Present</span>
+              </div>
+              <p class="text-xs text-gray-600 font-medium">Soft Nexis Technology Pvt. Ltd.</p>
+              <ul class="list-disc list-inside mt-1 text-xs text-gray-600 space-y-1 pl-1">
+                <li>Built an ML model predicting IPL match outcomes with 85% accuracy.</li>
+                <li>Processed and preprocessed over 10,000+ match records for feature engineering.</li>
+                <li>Evaluated model using key classification metrics (precision, recall, F1-score).</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-gray-850 text-sm">Full Stack Web Developer Intern</h3>
+                <span class="text-xs text-indigo-600 font-medium whitespace-nowrap">2 Months</span>
+              </div>
+              <p class="text-xs text-gray-600 font-medium">Saredify Web Plus Academy Pvt. Ltd. | Project: Akshaya Food Restaurant</p>
+              <ul class="list-disc list-inside mt-1 text-xs text-gray-600 space-y-1 pl-1">
+                <li>Developed role-based User and Admin panels using the MERN Stack.</li>
+                <li>Implemented CRUD operations for dynamic food menu and item management.</li>
+                <li>Enabled user ordering, interactive cart management, and online menu search.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-start">
+                <h3 class="font-bold text-gray-850 text-sm">Machine Learning Intern</h3>
+                <span class="text-xs text-indigo-600 font-medium whitespace-nowrap">2 Months</span>
+              </div>
+              <p class="text-xs text-gray-600 font-medium">Inspire Technologies Pvt. Ltd. | Project: Diabetes Prediction System</p>
+              <ul class="list-disc list-inside mt-1 text-xs text-gray-600 space-y-1 pl-1">
+                <li>Created a predictive model for classification of diabetes risks with 87% accuracy.</li>
+                <li>Performed extensive exploratory data analysis, data cleansing, and feature selection.</li>
+                <li>Applied algorithms including Scikit-learn Random Forests, Logistic Regression.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Projects</h2>
+          <div class="space-y-3">
+            <div>
+              <h3 class="font-bold text-gray-800 text-sm">Campfire Food Restaurant Website</h3>
+              <p class="text-xs text-indigo-600 font-medium">HTML | CSS | JavaScript</p>
+              <ul class="list-disc list-inside mt-1 text-xs text-gray-600 pl-1">
+                <li>Collaborated in a team of 2 to develop the frontend of a restaurant catalog.</li>
+                <li>Created custom CSS styles and layouts for multi-device responsive compatibility.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Certifications</h2>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1 pl-1">
+            <li><span class="font-semibold text-gray-700">Full Stack Web Developer:</span> Saredufy Web Plus Academy Pvt. Ltd.</li>
+            <li><span class="font-semibold text-gray-700">AWS Trainee Graduate Badge:</span> Amazon Web Services (AWS)</li>
+          </ul>
+        </section>
+
+        <!-- Achievements -->
+        <section>
+          <h2 class="text-base font-bold text-gray-900 border-b border-gray-200 pb-2 mb-3 uppercase tracking-wider text-indigo-600">Achievements</h2>
+          <ul class="list-disc list-inside text-xs text-gray-600 space-y-1.5 pl-1">
+            <li>Received an <span class="font-semibold text-gray-800">Appreciation Certificate</span> for active participation in the Make-A-THON Hackathon organized by Titan Design Impact.</li>
+            <li>Earned the <span class="font-semibold text-gray-800">"Pragati: Path to Future - Cohort 6"</span> Certificate from Infosys Springboard for career readiness and skill development.</li>
+          </ul>
+        </section>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
