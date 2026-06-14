@@ -57,7 +57,7 @@ function Contact() {
     setLoading(true);
     try {
       // Connect to Express backend on port 5004 (which we set up)
-      const response = await fetch('http://localhost:5004/api/contact', {
+      const response = await fetch('https://portfolio-backend-d71o.onrender.com/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
